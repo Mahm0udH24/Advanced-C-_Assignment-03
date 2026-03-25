@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="../BrowserSystem.Services/BrowserSystem.Services.csproj" />
+  <Project Path="../GameSystem.Models/GameSystem.Models.csproj" />
+  <Project Path="../PhoneBookApp.Models/PhoneBookApp.Models.csproj" />
+  <Project Path="../PrinterSystem.Models/PrinterSystem.Models.csproj" />
+  <Project Path="../SchoolSystem.Services/SchoolSystem.Services.csproj" />
+  <Project Path="SchoolSystem.Models.csproj" />
+</Solution>
